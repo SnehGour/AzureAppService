@@ -1,0 +1,106 @@
+# Build results
+
+[Bb]in/
+[Oo]bj/
+out/
+publish/
+
+# Visual Studio
+
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+
+.idea/
+
+# VS Code
+
+.vscode/
+
+# NuGet
+
+packages/
+*.nupkg
+*.snupkg
+
+# Test Results
+
+TestResults/
+*.trx
+
+# Logs
+
+*.log
+
+# Azure
+
+PublishProfiles/
+*.PublishSettings
+
+# IIS Express
+
+.vs/config/
+
+# Entity Framework
+
+*.mdf
+*.ldf
+
+# Resharper
+
+_ReSharper*/
+*.DotSettings.user
+
+# Azure Functions
+
+local.settings.json
+
+# User-specific files
+
+*.rsuser
+
+# OS generated files
+
+.DS_Store
+Thumbs.db
+
+# Node.js
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files
+
+.env
+.env.*
+
+# Coverage
+
+coverage/
+*.coverage
+*.coveragexml
+
+# Temporary files
+
+tmp/
+temp/
+*.tmp
+
+# Generated files
+
+Generated/
+wwwroot/lib/
+
+# Secrets
+
+secrets.json
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.local.json
+
